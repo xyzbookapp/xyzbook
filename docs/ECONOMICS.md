@@ -17,6 +17,24 @@ The goal is to create a transparent, sustainable and user-aligned economic syste
 - Community-aligned governance
 - Economic parameters must be documented before deployment
 
+## Market Participants
+
+### Traders
+
+Users can buy and sell positions based on their prediction of an event outcome.
+
+### Liquidity Providers
+
+Liquidity providers supply capital to markets and earn fees according to the rules of each market.
+
+### Market Creators
+
+Market creators can create prediction markets with clearly defined questions, outcomes, resolution rules and expiry conditions.
+
+### Protocol
+
+The protocol coordinates markets, trading, settlement, fees and governance.
+
 ## Fees
 
 The protocol may charge fees on eligible market activity.
@@ -29,6 +47,13 @@ Fee parameters should be:
 - Documented publicly
 
 No fee should be hidden from users.
+
+Potential protocol revenue sources include:
+
+- Trading fees
+- Market creation fees
+- Settlement fees
+- Optional liquidity-related fees
 
 ## Market Rules
 
@@ -46,6 +71,14 @@ Each market must define:
 
 Market rules must be available before users participate.
 
+## Liquidity
+
+Liquidity is an important part of the XYZBook ecosystem.
+
+The protocol should support efficient liquidity mechanisms while protecting users from unnecessary risks.
+
+Liquidity incentives may be introduced when appropriate.
+
 ## Risk Parameters
 
 The protocol should maintain configurable risk parameters including:
@@ -58,6 +91,19 @@ The protocol should maintain configurable risk parameters including:
 - Market-specific risk parameters
 
 Risk parameters may be adjusted through the documented governance process.
+
+## Risk Management
+
+XYZBook does not guarantee profits.
+
+The protocol should implement appropriate safeguards against:
+
+- Market manipulation
+- Oracle failures
+- Smart contract vulnerabilities
+- Excessive exposure
+- Fraudulent markets
+- Sybil attacks
 
 ## Treasury
 
